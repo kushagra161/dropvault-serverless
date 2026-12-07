@@ -1,5 +1,8 @@
 # DropVault — Serverless Secure File-Sharing SaaS on AWS
 
+
+![dropvault](docs/4_dropvault.png)
+
 A multi-tenant file-sharing backend (think a mini WeTransfer/Google Drive) built entirely on serverless AWS: Cognito auth, API Gateway with a JWT authorizer, Lambda, S3 presigned URLs and DynamoDB, all provisioned with Terraform. It costs ~₹0 at idle.
 
 ```
